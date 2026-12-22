@@ -3,7 +3,7 @@
   "description": "Sinbo Precision sheet metal DFM review skill: 12-point quick screen, SM-01..SM-18 rule book, material / finish tables and a zero-dependency calculator (bend radius, flange, hole-to-bend, flat pattern, laser hole limits).",
   "version": "1.0.0",
   "author": {
-    "name": "Sinbo Precision",
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
     "url": "https://sinbo-machining.com"
   },
   "homepage": "https://github.com/anohesinbocnc-create/sinbo-sheet-metal-dfm-skill",

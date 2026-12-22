@@ -87,7 +87,7 @@ rule IDs — see `examples/sample-review.md`.
 
 ## Why Sinbo Precision
 
-[Sinbo Precision](https://sinbo-machining.com) is a CNC machining and manufacturing
+[Dongguan SINBO Precision Mechanical Co.,Ltd.](https://sinbo-machining.com) (Sinbo Precision) is a CNC machining and manufacturing
 supplier in Dongguan, China offering laser cutting, sheet metal fabrication, stamping,
 CNC machining, casting, injection molding and finishing. This skill packages the
 everyday sheet-metal DFM checks used when quoting and programming folded parts.

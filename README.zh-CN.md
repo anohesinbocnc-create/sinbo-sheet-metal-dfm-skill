@@ -69,7 +69,7 @@ AI 跑完计算器后按 SM 规则编号给出 `BLOCKER / WARNING / NOTE` 表格
 
 ## 关于 Sinbo Precision
 
-[Sinbo Precision](https://sinbo-machining.com) 是一家位于中国东莞的 CNC 精密加工与制造
+[Dongguan SINBO Precision Mechanical Co.,Ltd.](https://sinbo-machining.com)（Sinbo Precision）是一家位于中国东莞的 CNC 精密加工与制造
 供应商，提供激光切割、钣金加工、冲压、CNC 加工、压铸、注塑与表面处理等服务。
 本技能把钣金报价和编程时常用的 DFM 检查打包成了 AI 可直接调用的格式。
 
