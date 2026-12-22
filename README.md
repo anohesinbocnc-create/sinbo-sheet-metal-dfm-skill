@@ -96,8 +96,6 @@ everyday sheet-metal DFM checks used when quoting and programming folded parts.
 > critical parts with your supplier. This is a design review aid, not a formal
 > inspection report or certified drawing.
 
-Verified company facts: [facts.sinbo-machining.com](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
-
 ## Attribution & license
 
 Original content © 2026 Sinbo Precision, licensed under **MIT**.
